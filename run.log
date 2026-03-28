@@ -1,0 +1,22 @@
+INFO:root:Job started
+INFO:root:Config loaded: seed=42, window=5, version=v1
+ERROR:root:Missing 'close' column
+INFO:root:Job finished
+2026-03-28 17:57:35,266 - INFO - Job started
+2026-03-28 17:57:35,268 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-03-28 17:57:35,302 - ERROR - Error: Missing 'close' column
+2026-03-28 17:57:35,302 - INFO - Job finished
+2026-03-28 18:00:47,041 - INFO - Job started
+2026-03-28 18:00:47,041 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-03-28 18:00:47,055 - INFO - Detected wrong delimiter, retrying with ';'
+2026-03-28 18:00:47,066 - ERROR - Error: Missing 'close' column. Found: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-03-28 18:00:47,066 - INFO - Job finished
+2026-03-28 18:02:50,604 - INFO - Job started
+2026-03-28 18:02:50,604 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-28 18:02:50,626 - ERROR - Missing 'close' column. Found: ['timestamp,open,high,low,close,volume_btc,volume_usd', 'unnamed: 1']
+2026-03-28 18:02:50,628 - INFO - Job finished
+2026-03-28 18:04:48,306 - INFO - Job started
+2026-03-28 18:04:48,306 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-28 18:04:48,346 - INFO - Rows loaded: 10000
+2026-03-28 18:04:48,353 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.0, 'latency_ms': 47, 'seed': 42, 'status': 'success'}
+2026-03-28 18:04:48,354 - INFO - Job finished
